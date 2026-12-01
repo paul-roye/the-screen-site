@@ -319,3 +319,16 @@ img { max-width: 100%; }
 .admin td.actes { white-space: nowrap; }
 .admin .mini { font: 700 .8rem/1 var(--f-ui); padding: .45em .6em; border: 1px solid var(--trait-fort); background: transparent; color: var(--os); cursor: pointer; border-radius: 0; }
 .admin .defile { overflow-x: auto; }
+
+/* The Screen est pour le MJ : un gros bandeau sous son en-tête (les joueurs le téléchargeaient en pensant qu'il était pour
+   eux), et un rappel près du bouton de téléchargement. */
+.pour-mj { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 1rem 1.25rem; margin: 0 0 2rem; padding: 1.1rem 1.4rem;
+  border: 2px solid var(--c-screen); background: color-mix(in srgb, var(--c-screen) 12%, var(--pierre)); box-shadow: var(--ombre); clip-path: var(--decoupe); }
+.pour-mj__signe { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: var(--c-screen); color: var(--sur-accent); font: 700 1.8rem/1 var(--f-titre); }
+.pour-mj__titre { margin: 0 0 .25rem; font: 700 1.35rem/1.2 var(--f-titre); letter-spacing: var(--espace-titre); color: var(--os); }
+.pour-mj__texte p:last-child { margin: 0; color: var(--cendre); }
+.pour-mj__lien { border-color: var(--c-seat); color: var(--c-seat); white-space: nowrap; }
+.pour-mj__lien:hover { background: color-mix(in srgb, var(--c-seat) 14%, transparent); }
+.pour-mj__rappel { margin: 0 0 .5rem; color: var(--c-screen); }
+.pour-mj__rappel a { color: var(--c-seat); }
+@media (max-width: 720px) { .pour-mj { grid-template-columns: auto minmax(0, 1fr); } .pour-mj__lien { grid-column: 1 / -1; justify-self: start; } }
