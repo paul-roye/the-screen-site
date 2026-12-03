@@ -1,21 +1,21 @@
 {
   "the-screen": {
-    "version": "1.4.0",
-    "date": "2026-11-30",
-    "fichier": "the-screen-1.4.0.zip",
-    "nouveautes": "cartes animées, HD et 4K",
+    "version": "1.5.0",
+    "date": "2026-12-04",
+    "fichier": "the-screen-1.5.0.zip",
+    "nouveautes": "jouer à distance, journal des jets, chuchotements",
     "points": [
-      "Médias : le widget Images devient Médias : ajoutez aussi des vidéos MP4 et WebM, dont l’image fixe est faite d’office ; montrez un média seul aux joueurs, sans jetons ni brouillard.",
-      "Cartes animées : une carte qui a sa vidéo s’anime sur l’écran des joueurs (réglage du plugin, et en option dans le widget).",
-      "HD, 4K, avec ou sans grille : les versions d’une même carte sont regroupées dans la bibliothèque ; l’écran des joueurs prend celle qui convient à sa définition, ou celle que vous choisissez. Calibrage, brouillard et jetons restent valables d’une version à l’autre.",
-      "Compresser une vidéo : glissez une vidéo sur outils/Compresser une vidéo.cmd, une copie juste sous 100 Mo est faite à côté (il faut ffmpeg).",
-      "Wiki : l’import suit le nouveau format de vvd.world.",
-      "Extensions des joueurs : la ligne de The Seat · Party s’écrit de nouveau dans les notes publiques de la campagne.",
-      "Personnages : un compagnon ou un acolyte absent de vos données prend l’image de son profil D&D Beyond."
+      "En ligne : vos joueurs rejoignent la partie chez eux, chacun par son lien : la carte et les pions, leur fiche D&D Beyond, la musique, les jets. Par un relais sur votre propre compte Cloudflare, pas encore fourni dans le zip.",
+      "Écran des joueurs : une destination à choisir, Rien, TV ou En ligne ; pions liés au combat avec un anneau de santé, et les marques des héros sur les monstres.",
+      "Journal des jets : les jets faits sur les fiches D&D Beyond, en direct ; leurs dés roulent sur votre page, et l’initiative remplit Combat.",
+      "Chuchotements : des messages privés, en votre nom ou au nom d’un PNJ, d’un dieu, d’un patron ; les joueurs vous répondent, et se chuchotent entre eux sous vos yeux.",
+      "Personnages : les PV d’un compagnon ou d’un acolyte depuis sa fiche, et ceux de tous d’un clic sur la barre.",
+      "Médias : plusieurs médias choisis d’un coup, et réglés d’un clic droit.",
+      "Site de campagne : son export joint au prompt de fin de session."
     ]
   },
   "scribe": {
-    "version": "1.20.0"
+    "version": "1.23.0"
   },
   "party": {
     "version": "1.7.0",
