@@ -1,10 +1,11 @@
 {
   "the-screen": {
-    "version": "1.5.0",
+    "version": "1.5.1",
     "date": "2026-12-04",
-    "fichier": "the-screen-1.5.0.zip",
-    "nouveautes": "jouer à distance, journal des jets, chuchotements",
+    "fichier": "the-screen-1.5.1.zip",
+    "nouveautes": "jouer à distance, journal des jets, chuchotements ; brouillard corrigé",
     "points": [
+      "1.5.1 : sur l’écran des joueurs, le brouillard, les jetons et les pions tracés sur une carte dont la version joueurs n’a pas la taille de la version MJ vont bien sous le pointeur.",
       "En ligne : vos joueurs rejoignent la partie chez eux, chacun par son lien : la carte et les pions, leur fiche D&D Beyond, la musique, les jets. Par un relais sur votre propre compte Cloudflare, pas encore fourni dans le zip.",
       "Écran des joueurs : une destination à choisir, Rien, TV ou En ligne ; pions liés au combat avec un anneau de santé, et les marques des héros sur les monstres.",
       "Journal des jets : les jets faits sur les fiches D&D Beyond, en direct ; leurs dés roulent sur votre page, et l’initiative remplit Combat.",
