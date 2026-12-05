@@ -1,22 +1,19 @@
 {
   "the-screen": {
-    "version": "1.5.1",
-    "date": "2026-12-04",
-    "fichier": "the-screen-1.5.1.zip",
-    "nouveautes": "jouer à distance, journal des jets, chuchotements ; brouillard corrigé",
+    "version": "1.6.0",
+    "date": "2026-12-05",
+    "fichier": "the-screen-1.6.0.zip",
+    "nouveautes": "page joueur en cases, compagnon et formes sauvages sans extension, mÃ©daillons",
     "points": [
-      "1.5.1 : sur l’écran des joueurs, le brouillard, les jetons et les pions tracés sur une carte dont la version joueurs n’a pas la taille de la version MJ vont bien sous le pointeur.",
-      "En ligne : vos joueurs rejoignent la partie chez eux, chacun par son lien : la carte et les pions, leur fiche D&D Beyond, la musique, les jets. Par un relais sur votre propre compte Cloudflare, pas encore fourni dans le zip.",
-      "Écran des joueurs : une destination à choisir, Rien, TV ou En ligne ; pions liés au combat avec un anneau de santé, et les marques des héros sur les monstres.",
-      "Journal des jets : les jets faits sur les fiches D&D Beyond, en direct ; leurs dés roulent sur votre page, et l’initiative remplit Combat.",
-      "Chuchotements : des messages privés, en votre nom ou au nom d’un PNJ, d’un dieu, d’un patron ; les joueurs vous répondent, et se chuchotent entre eux sous vos yeux.",
-      "Personnages : les PV d’un compagnon ou d’un acolyte depuis sa fiche, et ceux de tous d’un clic sur la barre.",
-      "Médias : plusieurs médias choisis d’un coup, et réglés d’un clic droit.",
-      "Site de campagne : son export joint au prompt de fin de session."
+      "Page joueur : toutes les fenÃªtres (carte, fiche, jets, chuchotements, groupe, compagnon, formes) se rangent en cases, cÃ´te Ã  cÃ´te, lâ€™une au-dessus de lâ€™autre ou en onglets ; contre un bord de lâ€™Ã©cran, toute la largeur ou toute la hauteur. La carte nâ€™est une fenÃªtre que quand vous diffusez. Gestes au doigt sur tablette et plein Ã©cran.",
+      "Compagnon et formes sauvages : les fenÃªtres de Companion et Wild Shape dans la page joueur, mÃªme sans extension (par lâ€™extension du MJ, Scribe 1.24.0).",
+      "MÃ©daillons des hÃ©ros : ensanglantÃ©, critique qui pulse, un hÃ©ros Ã  terre couchÃ© avec ses jets contre la mort.",
+      "Relais partagÃ© : un mÃªme relais Cloudflare pour plusieurs MJ, chacun avec sa clÃ©.",
+      "Groupe : la fenÃªtre du groupe ne reste plus vide sur tablette."
     ]
   },
   "scribe": {
-    "version": "1.23.0"
+    "version": "1.24.0"
   },
   "party": {
     "version": "1.7.2",
