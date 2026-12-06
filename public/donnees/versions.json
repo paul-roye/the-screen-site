@@ -1,19 +1,18 @@
 {
   "the-screen": {
-    "version": "1.6.0",
-    "date": "2026-12-05",
-    "fichier": "the-screen-1.6.0.zip",
-    "nouveautes": "page joueur en cases, compagnon et formes sauvages sans extension, mÃ©daillons",
+    "version": "1.6.1",
+    "date": "2026-12-06",
+    "fichier": "the-screen-1.6.1.zip",
+    "nouveautes": "chuchotements qu’on ne rate plus, sources de lumière, zones déplaçables",
     "points": [
-      "Page joueur : toutes les fenÃªtres (carte, fiche, jets, chuchotements, groupe, compagnon, formes) se rangent en cases, cÃ´te Ã  cÃ´te, lâ€™une au-dessus de lâ€™autre ou en onglets ; contre un bord de lâ€™Ã©cran, toute la largeur ou toute la hauteur. La carte nâ€™est une fenÃªtre que quand vous diffusez. Gestes au doigt sur tablette et plein Ã©cran.",
-      "Compagnon et formes sauvages : les fenÃªtres de Companion et Wild Shape dans la page joueur, mÃªme sans extension (par lâ€™extension du MJ, Scribe 1.24.0).",
-      "MÃ©daillons des hÃ©ros : ensanglantÃ©, critique qui pulse, un hÃ©ros Ã  terre couchÃ© avec ses jets contre la mort.",
-      "Relais partagÃ© : un mÃªme relais Cloudflare pour plusieurs MJ, chacun avec sa clÃ©.",
-      "Groupe : la fenÃªtre du groupe ne reste plus vide sur tablette."
+      "Chuchotements : chez le joueur, un carillon, la fenêtre passe devant les autres et l’onglet le signale ; chez le MJ, la fenêtre s’agrandit et garde sa taille.",
+      "Écran des joueurs : un jeton Source de lumière (lumière vive et faible, en pieds), visible là où le brouillard est levé.",
+      "Écran des joueurs : les règles et zones d’effet tracées se déplacent à la main, les terrains avec Maj.",
+      "PV des héros : dégâts, soins et PV temporaires posés par le MJ sont refaits sur la fiche relue juste avant d’écrire (Scribe 1.25.0) : ils n’effacent plus les PV temporaires d’une Forme sauvage."
     ]
   },
   "scribe": {
-    "version": "1.24.0"
+    "version": "1.25.0"
   },
   "party": {
     "version": "1.7.2",
@@ -21,9 +20,9 @@
     "fichier": "extension-groupe-1.7.2.zip"
   },
   "wild-shape": {
-    "version": "1.7.0",
-    "date": "2026-12-05",
-    "fichier": "extension-druide-1.7.0.zip"
+    "version": "1.7.1",
+    "date": "2026-12-06",
+    "fichier": "extension-druide-1.7.1.zip"
   },
   "companion": {
     "version": "1.11.0",
