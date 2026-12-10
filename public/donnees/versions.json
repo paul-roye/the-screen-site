@@ -1,18 +1,21 @@
 {
   "the-screen": {
-    "version": "1.6.1",
-    "date": "2026-12-06",
-    "fichier": "the-screen-1.6.1.zip",
-    "nouveautes": "chuchotements qu’on ne rate plus, sources de lumière, zones déplaçables",
+    "version": "1.7.0",
+    "date": "2026-12-10",
+    "fichier": "the-screen-1.7.0.zip",
+    "nouveautes": "page joueur en ligne refaite, Carnet des joueurs, PV changés par le joueur",
     "points": [
-      "Chuchotements : chez le joueur, un carillon, la fenêtre passe devant les autres et l’onglet le signale ; chez le MJ, la fenêtre s’agrandit et garde sa taille.",
-      "Écran des joueurs : un jeton Source de lumière (lumière vive et faible, en pieds), visible là où le brouillard est levé.",
-      "Écran des joueurs : les règles et zones d’effet tracées se déplacent à la main, les terrains avec Maj.",
-      "PV des héros : dégâts, soins et PV temporaires posés par le MJ sont refaits sur la fiche relue juste avant d’écrire (Scribe 1.25.0) : ils n’effacent plus les PV temporaires d’une Forme sauvage."
+      "Page joueur en ligne refaite : la carte, une image ou le fond de la campagne ; l’ordre de combat dans le titre ; son héros et le groupe en médaillons aux couleurs de leur santé ; jets, chuchotements, compagnon et formes sauvages dans un tiroir ou en fenêtres.",
+      "Chaque joueur pose ses dégâts, ses soins et ses PV temporaires depuis sa barre de PV ; ils sont écrits sur sa fiche D&D Beyond.",
+      "Carnet des joueurs : un carnet du groupe, que le MJ lit, et un carnet personnel par joueur ; fil de la séance, sections avec cases à cocher et listes, « @ » pour citer une page du site ou du wiki de la campagne ; repris dans le prompt de fin de session.",
+      "Dés : le d100 roule en deux dés, dizaines et unités, avec avantage ou désavantage.",
+      "Écran des joueurs : libellé des règles et zones d’effet dans un encadré de leur couleur, héros ensanglanté en orange et critique en rouge, pions nets à tout zoom.",
+      "Scribe 1.26.0 relève chaque campagne ouverte dans un onglet du gestionnaire.",
+      "Pour la page joueur et le Carnet : redéployer son relais (en-ligne/deployer.ps1)."
     ]
   },
   "scribe": {
-    "version": "1.25.0"
+    "version": "1.26.0"
   },
   "party": {
     "version": "1.7.2",
@@ -20,13 +23,13 @@
     "fichier": "extension-groupe-1.7.2.zip"
   },
   "wild-shape": {
-    "version": "1.7.1",
-    "date": "2026-12-06",
-    "fichier": "extension-druide-1.7.1.zip"
+    "version": "1.9.0",
+    "date": "2026-12-10",
+    "fichier": "extension-druide-1.9.0.zip"
   },
   "companion": {
-    "version": "1.11.0",
-    "date": "2026-12-05",
-    "fichier": "extension-compagnon-1.11.0.zip"
+    "version": "1.12.0",
+    "date": "2026-12-10",
+    "fichier": "extension-compagnon-1.12.0.zip"
   }
 }
