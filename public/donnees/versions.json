@@ -1,21 +1,31 @@
 {
   "the-screen": {
-    "version": "1.7.0",
-    "date": "2026-12-10",
-    "fichier": "the-screen-1.7.0.zip",
-    "nouveautes": "page joueur en ligne refaite, Carnet des joueurs, PV changés par le joueur",
+    "version": "1.8.0",
+    "date": "2026-12-14",
+    "fichier": "the-screen-1.8.0.zip",
+    "nouveautes": "noms en français, fiche de personnage des joueurs, effets de classe",
     "points": [
-      "Page joueur en ligne refaite : la carte, une image ou le fond de la campagne ; l’ordre de combat dans le titre ; son héros et le groupe en médaillons aux couleurs de leur santé ; jets, chuchotements, compagnon et formes sauvages dans un tiroir ou en fenêtres.",
-      "Chaque joueur pose ses dégâts, ses soins et ses PV temporaires depuis sa barre de PV ; ils sont écrits sur sa fiche D&D Beyond.",
-      "Carnet des joueurs : un carnet du groupe, que le MJ lit, et un carnet personnel par joueur ; fil de la séance, sections avec cases à cocher et listes, « @ » pour citer une page du site ou du wiki de la campagne ; repris dans le prompt de fin de session.",
-      "Dés : le d100 roule en deux dés, dizaines et unités, avec avantage ou désavantage.",
-      "Écran des joueurs : libellé des règles et zones d’effet dans un encadré de leur couleur, héros ensanglanté en orange et critique en rouge, pions nets à tout zoom.",
-      "Scribe 1.26.0 relève chaque campagne ouverte dans un onglet du gestionnaire.",
-      "Pour la page joueur et le Carnet : redéployer son relais (en-ligne/deployer.ps1)."
+      "Noms en français : les noms officiels du DRS 5.2.1 dans le journal des jets, les inventaires, les fiches de monstres et des héros ; une option de la campagne et de chaque joueur.",
+      "Fiche de personnage, à l’essai : « Ma fiche » dans la page joueur, la fiche D&D Beyond du joueur en français, qui lit et écrit jets, PV, emplacements, usages, repos, états et inventaire.",
+      "Effets de classe débloqués héros par héros : rage, châtiment divin, bouclier de la foi, trait ensorcelé, décharge occulte, marque du chasseur…, joués chez tous les joueurs et sur la TV.",
+      "Page joueur au doigt sur tablette, sur téléphone et en demi-écran ; menu plein écran, fenêtre seule ou vue épurée.",
+      "Écran des joueurs : jetons cachés aux joueurs, brouillard sans couture, pions à la taille de la créature.",
+      "Scribe 1.28.0 accepte les écritures de la fiche des joueurs.",
+      "Pour la page joueur : redéployer son relais (en-ligne/deployer.ps1)."
     ]
   },
   "scribe": {
-    "version": "1.26.0"
+    "version": "1.28.0"
+  },
+  "seat": {
+    "version": "0.5.0",
+    "date": "2026-12-14",
+    "fichier": "extension-seat-0.5.0.zip"
+  },
+  "tongues": {
+    "version": "1.2.1",
+    "date": "2026-12-14",
+    "fichier": "extension-traduction-1.2.1.zip"
   },
   "party": {
     "version": "1.7.3",
