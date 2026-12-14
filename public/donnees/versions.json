@@ -18,18 +18,18 @@
     "version": "1.26.0"
   },
   "party": {
-    "version": "1.7.2",
-    "date": "2026-12-05",
-    "fichier": "extension-groupe-1.7.2.zip"
+    "version": "1.7.3",
+    "date": "2026-12-14",
+    "fichier": "extension-groupe-1.7.3.zip"
   },
   "wild-shape": {
-    "version": "1.9.0",
-    "date": "2026-12-10",
-    "fichier": "extension-druide-1.9.0.zip"
+    "version": "1.13.6",
+    "date": "2026-12-14",
+    "fichier": "extension-druide-1.13.6.zip"
   },
   "companion": {
-    "version": "1.12.0",
-    "date": "2026-12-10",
-    "fichier": "extension-compagnon-1.12.0.zip"
+    "version": "1.17.0",
+    "date": "2026-12-14",
+    "fichier": "extension-compagnon-1.17.0.zip"
   }
 }
