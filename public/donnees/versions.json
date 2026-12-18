@@ -1,17 +1,16 @@
 {
   "the-screen": {
-    "version": "1.8.0",
-    "date": "2026-12-14",
-    "fichier": "the-screen-1.8.0.zip",
-    "nouveautes": "noms en français, fiche de personnage des joueurs, effets de classe",
+    "version": "1.9.0",
+    "date": "2026-12-18",
+    "fichier": "the-screen-1.9.0.zip",
+    "nouveautes": "vos propres addons, sources de la campagne, documentation",
     "points": [
-      "Noms en français : les noms officiels du DRS 5.2.1 dans le journal des jets, les inventaires, les fiches de monstres et des héros ; une option de la campagne et de chaque joueur.",
-      "Fiche de personnage, à l’essai : « Ma fiche » dans la page joueur, la fiche D&D Beyond du joueur en français, qui lit et écrit jets, PV, emplacements, usages, repos, états et inventaire.",
-      "Effets de classe débloqués héros par héros : rage, châtiment divin, bouclier de la foi, trait ensorcelé, décharge occulte, marque du chasseur…, joués chez tous les joueurs et sur la TV.",
-      "Page joueur au doigt sur tablette, sur téléphone et en demi-écran ; menu plein écran, fenêtre seule ou vue épurée.",
-      "Écran des joueurs : jetons cachés aux joueurs, brouillard sans couture, pions à la taille de la créature.",
-      "Scribe 1.28.0 accepte les écritures de la fiche des joueurs.",
-      "Pour la page joueur : redéployer son relais (en-ligne/deployer.ps1)."
+      "Vos addons : un outil, une mécanique de jeu ou une connexion à un appareil que vous écrivez vous-même, dans un dossier addons/ que les mises à jour ne touchent pas. Guide et exemple à recopier dans docs/addons/.",
+      "Sources de la campagne : un onglet « Sources » où régler et importer le wiki et le site de la campagne, chacun avec ce à quoi il sert.",
+      "Écran des joueurs : une fonction du gestionnaire, avec son onglet ; le polygone du brouillard se trace là où vous cliquez ; menu d’un pion au clic droit.",
+      "Documentation dans le zip (docs/) : carte des dossiers, architecture, contrat des addons.",
+      "Combat : « Tour suivant » ne bloque plus sur un acolyte.",
+      "Mise à jour depuis n’importe quelle version : vos réglages sont repris tels quels."
     ]
   },
   "scribe": {
