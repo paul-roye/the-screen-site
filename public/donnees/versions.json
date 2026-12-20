@@ -1,14 +1,14 @@
 {
   "the-screen": {
-    "version": "1.10.0",
-    "date": "2026-12-19",
-    "fichier": "the-screen-1.10.0.zip",
-    "nouveautes": "effets qui se déclenchent seuls, vues des joueurs pour vos addons",
+    "version": "1.10.1",
+    "date": "2026-12-20",
+    "fichier": "the-screen-1.10.1.zip",
+    "nouveautes": "vos tableaux à votre main : en ajouter, les renommer, les grouper",
     "points": [
-      "Effets automatiques : un 20 naturel ou un soin lance son effet tout seul sur le pion du héros, une fois le dé posé, sur votre page, sur la TV et chez les joueurs en ligne. Une case par effet dans l’onglet « Écran des joueurs ».",
-      "Vues des joueurs : ce qu’un outil montre aux joueurs par-dessus l’écran, comme une image. Le panneau des quêtes en est une ; bouton « Vues » du widget Écran des joueurs.",
-      "Pour vos addons : déclarer ses effets et ses vues, les montrer et les mettre à jour sur la TV comme en ligne. Guides docs/addons/vues.md et docs/addons/effets.md, exemple mis à jour.",
-      "En ligne : redéployez votre relais après la mise à jour pour que vos joueurs voient effets et vues chez eux."
+      "Gérer les tableaux : une roue à côté des boutons Exploration et Rencontre, quand la disposition n’est pas verrouillée, pour ajouter un tableau, en dupliquer un, le renommer, changer son icône, le déplacer ou le supprimer.",
+      "Bouton seul ou groupé : chaque tableau a son bouton dans l’en-tête, ou partage celui d’autres tableaux, avec une flèche pour passer de l’un à l’autre.",
+      "Rencontre se renomme mais ne se supprime pas : « Lancer » une rencontre y mène toujours.",
+      "Mise à jour : vos dispositions sont reprises telles quelles."
     ]
   },
   "scribe": {
