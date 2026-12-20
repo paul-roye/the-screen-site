@@ -1,42 +1,42 @@
 {
   "the-screen": {
-    "version": "1.10.1",
+    "version": "1.11.0",
     "date": "2026-12-20",
-    "fichier": "the-screen-1.10.1.zip",
-    "nouveautes": "vos tableaux à votre main : en ajouter, les renommer, les grouper",
+    "fichier": "the-screen-1.11.0.zip",
+    "nouveautes": "le gestionnaire et les extensions vous disent quand une version plus récente est publiée ici",
     "points": [
-      "Gérer les tableaux : une roue à côté des boutons Exploration et Rencontre, quand la disposition n’est pas verrouillée, pour ajouter un tableau, en dupliquer un, le renommer, changer son icône, le déplacer ou le supprimer.",
-      "Bouton seul ou groupé : chaque tableau a son bouton dans l’en-tête, ou partage celui d’autres tableaux, avec une flèche pour passer de l’un à l’autre.",
-      "Rencontre se renomme mais ne se supprime pas : « Lancer » une rencontre y mène toujours.",
-      "Mise à jour : vos dispositions sont reprises telles quelles."
+      "Nouvelle version : une annonce en haut du tableau, une fois par version, et « Mise à jour » à côté du numéro de version, qui mène à ce site. Rien ne se met à jour seul, rien n’est envoyé au site.",
+      "Un lien « Site » en haut à droite du gestionnaire, et dans les options de la page des joueurs en ligne (relais à redéployer).",
+      "Les extensions des joueurs préviennent aussi leur joueur : The Seat 0.6.0, Party 1.8.0, Companion 1.18.0, Wild Shape 1.14.0, Tongues 1.3.0.",
+      "Vos addons : leur statut en clair dans l’onglet Plugins (Actif, Inactif, Erreur, Incompatible), et un module se choisit pour une campagne d’une case à cocher."
     ]
   },
   "scribe": {
     "version": "1.28.0"
   },
   "seat": {
-    "version": "0.5.0",
-    "date": "2026-12-14",
-    "fichier": "extension-seat-0.5.0.zip"
+    "version": "0.6.0",
+    "date": "2026-12-20",
+    "fichier": "extension-seat-0.6.0.zip"
   },
   "tongues": {
-    "version": "1.2.1",
-    "date": "2026-12-14",
-    "fichier": "extension-traduction-1.2.1.zip"
+    "version": "1.3.0",
+    "date": "2026-12-20",
+    "fichier": "extension-traduction-1.3.0.zip"
   },
   "party": {
-    "version": "1.7.3",
-    "date": "2026-12-14",
-    "fichier": "extension-groupe-1.7.3.zip"
+    "version": "1.8.0",
+    "date": "2026-12-20",
+    "fichier": "extension-groupe-1.8.0.zip"
   },
   "wild-shape": {
-    "version": "1.13.6",
-    "date": "2026-12-14",
-    "fichier": "extension-druide-1.13.6.zip"
+    "version": "1.14.0",
+    "date": "2026-12-20",
+    "fichier": "extension-druide-1.14.0.zip"
   },
   "companion": {
-    "version": "1.17.0",
-    "date": "2026-12-14",
-    "fichier": "extension-compagnon-1.17.0.zip"
+    "version": "1.18.0",
+    "date": "2026-12-20",
+    "fichier": "extension-compagnon-1.18.0.zip"
   }
 }
